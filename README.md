@@ -13,10 +13,10 @@ Android video feed app using Media3 ExoPlayer with a custom controller that anim
 ### Screenshots
 Add screenshots/GIFs to the `screenshots/` directory and they’ll render here:
 
-![Feed](screenshots/feed.png)
-![Fullscreen](screenshots/fullscreen.png)
-![Controller Show](screenshots/controller_show.gif)
-![Controller Hide](screenshots/controller_hide.gif)
+<img src="screenshots/feed.png" alt="Feed" width="400" />
+<img src="screenshots/fullscreen.png" alt="Fullscreen" width="400" />
+<img src="screenshots/controller_show.gif" alt="Controller Show" width="400" />
+<img src="screenshots/controller_hide.gif" alt="Controller Hide" width="400" />
 
 ### Project structure (high-level)
 - `app/src/main/java/com/videol/app/player/VideoPlayerManager.kt`: Owns the player, fullscreen flow, quality selection, and controller animations
