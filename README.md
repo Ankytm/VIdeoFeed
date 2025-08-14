@@ -10,8 +10,7 @@ Android video feed app using Media3 ExoPlayer with a custom controller that anim
 - **Mute toggle**: Global mute state synced between inline and fullscreen controllers.
 - **Quality selection**: Lists available video qualities and applies selection via `DefaultTrackSelector`.
 
-### Screenshots
-Add screenshots/GIFs to the `screenshots/` directory and they’ll render here:
+### Screenshots:
 
 <img src="screenshots/feed.png" alt="Feed" width="400" />
 <img src="screenshots/fullscreen.png" alt="Fullscreen" width="400" />
@@ -103,28 +102,6 @@ holder.playerView.setOnClickListener(null)
 2. Let Gradle sync
 3. Run the `app` configuration on a device or emulator
 
-### Git setup and push
-Run these commands in the project root to create the repo and push (replace YOUR_REPO_URL):
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: VideoL with synchronized controller animations"
-git branch -M main
-git remote add origin YOUR_REPO_URL
-git push -u origin main
-```
-
-### Troubleshooting (after package rename)
-- If Android Studio tries to launch `{com.example.videol/com.videol.app.MainActivity}`:
-  1. Uninstall the old app id from your device/emulator:
-     - `adb uninstall com.example.videol`
-  2. Clean and reinstall the new package:
-     - `./gradlew clean installDebug` (Mac/Linux)
-     - `gradlew.bat clean installDebug` (Windows)
-  3. In Run/Debug configuration, set Launch Options to "Launch default activity" (do not hardcode the old activity).
-  4. Optionally start explicitly:
-     - `adb shell am start -n com.videol.app/com.videol.app.MainActivity`
 
 ### Notes
 - The controller root id must be `exo_controller` in `view_player_controls.xml` for `PlayerView` to manage visibility.
