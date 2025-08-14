@@ -1,0 +1,72 @@
+# Gradle
+.gradle/
+build/
+app/build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+captures/
+.cxx/
+
+# Local configuration
+local.properties
+*.keystore
+*.jks
+*.pem
+*.p12
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated
+*.apk
+*.ap_*
+*.aab
+
+# Kotlin/Java
+.kotlintest/
+.kotlin/
+out/
+
+# NDK/CMake
+**/obj/
+**/.externalNativeBuild/
+
+# Sign-in configs
+google-services.json
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+
+# Other
+/.settings/
+/.classpath
+/.project
+
+# IntelliJ cache dirs
+**/.idea/caches/
+**/.idea/libraries/
+
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties

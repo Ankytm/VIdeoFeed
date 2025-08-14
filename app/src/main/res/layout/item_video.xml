@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="260dp"
+    android:layout_marginVertical="8dp">
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/playerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:controller_layout_id="@layout/view_player_controls"
+        app:use_controller="true"
+        app:show_buffering="when_playing"
+        app:use_artwork="true"
+        app:default_artwork="@drawable/ic_launcher_foreground"
+        app:show_subtitle_button="false"
+        app:show_shuffle_button="false" />
+
+    <!-- Thumbnail overlay shown when not playing -->
+    <ImageView
+        android:id="@+id/imgThumbnail"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:contentDescription="Thumbnail" />
+
+    <FrameLayout
+        android:id="@+id/overlayControls"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#0A000000">
+
+        <ImageView
+            android:id="@+id/btnPlay"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_gravity="center"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Play"
+            android:src="@drawable/icon_play" />
+    </FrameLayout>
+</FrameLayout>
+
+

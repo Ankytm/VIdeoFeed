@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">VIdeo L</string>
+    <item name="tag_controller_animation_wired" type="id"/>
+    <item name="tag_last_controller_visibility" type="id"/>
+</resources>
